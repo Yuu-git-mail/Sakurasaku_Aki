@@ -10,8 +10,8 @@
 - **モダンなデザイン**: 洗練されたダークモードと高品質なタイポグラフィによるプレミアムなユーザー体験。
 
 ## Structure
-- **Repository**: `Yuu-git-mail/hellohelloworld`
-- **URL**: `https://yuu-git-mail.github.io/hellohelloworld/`
+- **Repository**: `Yuu-git-mail/Sakurasaku_Aki`
+- **URL**: `https://yuu-git-mail.github.io/Sakurasaku_Aki/`
 - `/index.html`: メインのランディングページ。
 - `/assets/`: CSS、画像などのアセット（今後拡張予定）。
 - `/docs/`: プロジェクト管理用ドキュメント。
